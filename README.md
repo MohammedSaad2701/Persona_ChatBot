@@ -95,7 +95,7 @@ npm run dev
 Frontend environment variables:
 
 ```env
-VITE_BACKEND_URL=http://localhost:8000
+VITE_BACKEND_URL=https://persona-chatbot-1-oa10.onrender.com
 ```
 
 ## Example Request
@@ -128,5 +128,5 @@ LLM_MODEL=llama-3.1-8b-instant
 Deploy the frontend to Vercel or Netlify and add:
 
 ```env
-VITE_BACKEND_URL=https://your-backend-url.com
+VITE_BACKEND_URL=https://persona-chatbot-1-oa10.onrender.com
 ```

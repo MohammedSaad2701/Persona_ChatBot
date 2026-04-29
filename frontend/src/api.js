@@ -1,7 +1,9 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_BACKEND_URL || "http://localhost:8000",
+  baseURL:
+    import.meta.env.VITE_BACKEND_URL ||
+    "https://persona-chatbot-1-oa10.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },
