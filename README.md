@@ -66,6 +66,12 @@ GROQ_API_KEY=your_groq_api_key_here
 LLM_MODEL=llama-3.1-8b-instant
 ```
 
+Backend Python version:
+
+```text
+3.13
+```
+
 ## Frontend Workflow
 
 The React app manages:
